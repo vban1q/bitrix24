@@ -1,0 +1,16 @@
+{
+    "AUTO_EXECUTE": "1",
+    "DOCUMENT_TYPE": [
+        "lists",
+        "BizprocDocument",
+        "iblock_23"
+    ],
+    "ENTITY": "BizprocDocument",
+    "ID": "21",
+    "IS_MODIFIED": "N",
+    "MODIFIED": "2026-02-02T10:46:43+03:00",
+    "MODULE_ID": "lists",
+    "NAME": "Заявление на коммандировку",
+    "SYSTEM_CODE": "bitrix_trip",
+    "USER_ID": "1"
+}

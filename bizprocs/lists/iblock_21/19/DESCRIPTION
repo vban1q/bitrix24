@@ -1,0 +1,16 @@
+{
+    "AUTO_EXECUTE": "1",
+    "DOCUMENT_TYPE": [
+        "lists",
+        "BizprocDocument",
+        "iblock_21"
+    ],
+    "ENTITY": "BizprocDocument",
+    "ID": "19",
+    "IS_MODIFIED": "N",
+    "MODIFIED": "2026-02-02T10:46:42+03:00",
+    "MODULE_ID": "lists",
+    "NAME": "Исходящие документы",
+    "SYSTEM_CODE": "bitrix_outgoing_doc",
+    "USER_ID": "1"
+}

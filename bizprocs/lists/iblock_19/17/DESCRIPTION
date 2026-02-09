@@ -1,0 +1,16 @@
+{
+    "AUTO_EXECUTE": "1",
+    "DOCUMENT_TYPE": [
+        "lists",
+        "BizprocDocument",
+        "iblock_19"
+    ],
+    "ENTITY": "BizprocDocument",
+    "ID": "17",
+    "IS_MODIFIED": "N",
+    "MODIFIED": "2026-02-02T10:46:42+03:00",
+    "MODULE_ID": "lists",
+    "NAME": "Счет на оплату",
+    "SYSTEM_CODE": "bitrix_invoice",
+    "USER_ID": "1"
+}

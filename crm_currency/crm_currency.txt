@@ -1,0 +1,937 @@
+[
+    {
+        "CURRENCY": "RUB",
+        "AMOUNT_CNT": "1",
+        "AMOUNT": "1.0000",
+        "SORT": "100",
+        "BASE": "Y",
+        "FULL_NAME": "Российский рубль",
+        "LID": "ru",
+        "FORMAT_STRING": "# &#8381;",
+        "DEC_POINT": ".",
+        "THOUSANDS_SEP": null,
+        "DECIMALS": "2",
+        "DATE_UPDATE": "2026-01-31T14:05:56+03:00",
+        "localizations": {
+            "ar": {
+                "FORMAT_STRING": "&#8381;#",
+                "FULL_NAME": "روبل روسي",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "br": {
+                "FORMAT_STRING": "&#8381;#",
+                "FULL_NAME": "Russian Ruble",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "de": {
+                "FORMAT_STRING": "# &#8381;",
+                "FULL_NAME": "Russischer Rubel",
+                "DEC_POINT": ",",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "D",
+                "HIDE_ZERO": "Y"
+            },
+            "en": {
+                "FORMAT_STRING": "&#8381;#",
+                "FULL_NAME": "Russian Ruble",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "fr": {
+                "FORMAT_STRING": "&#8381;#",
+                "FULL_NAME": "Russian Ruble",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "id": {
+                "FORMAT_STRING": "&#8381;#",
+                "FULL_NAME": "Ruble Rusia",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "it": {
+                "FORMAT_STRING": "&#8381;#",
+                "FULL_NAME": "Rublo russo",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "ja": {
+                "FORMAT_STRING": "&#8381;#",
+                "FULL_NAME": "ロシアルーブル",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "kz": {
+                "FORMAT_STRING": "# &#8381;",
+                "FULL_NAME": "Ресей рублі",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "B",
+                "HIDE_ZERO": "Y"
+            },
+            "la": {
+                "FORMAT_STRING": "&#8381;#",
+                "FULL_NAME": "Rublo Ruso",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "ms": {
+                "FORMAT_STRING": "&#8381;#",
+                "FULL_NAME": "Rubel Rusia",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "pl": {
+                "FORMAT_STRING": "&#8381;#",
+                "FULL_NAME": "Russian Ruble",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "ru": {
+                "FORMAT_STRING": "# &#8381;",
+                "FULL_NAME": "Российский рубль",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "B",
+                "HIDE_ZERO": "Y"
+            },
+            "sc": {
+                "FORMAT_STRING": "&#8381;#",
+                "FULL_NAME": "Russian Ruble",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "tc": {
+                "FORMAT_STRING": "&#8381;#",
+                "FULL_NAME": "Russian Ruble",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "th": {
+                "FORMAT_STRING": "&#8381;#",
+                "FULL_NAME": "รูเบิลรัสเซีย",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "tr": {
+                "FORMAT_STRING": "&#8381;#",
+                "FULL_NAME": "Russian Ruble",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "ua": {
+                "FORMAT_STRING": "&#8381;#",
+                "FULL_NAME": "Російський рубль",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "vn": {
+                "FORMAT_STRING": "&#8381;#",
+                "FULL_NAME": "Russian Ruble",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            }
+        }
+    },
+    {
+        "CURRENCY": "USD",
+        "AMOUNT_CNT": "1",
+        "AMOUNT": "68.7900",
+        "SORT": "200",
+        "BASE": "N",
+        "FULL_NAME": "Доллар США",
+        "LID": "ru",
+        "FORMAT_STRING": "$#",
+        "DEC_POINT": ".",
+        "THOUSANDS_SEP": null,
+        "DECIMALS": "2",
+        "DATE_UPDATE": "2026-01-31T14:05:56+03:00",
+        "localizations": {
+            "ar": {
+                "FORMAT_STRING": "$#",
+                "FULL_NAME": "دولار أمريكي",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "br": {
+                "FORMAT_STRING": "$#",
+                "FULL_NAME": "US Dollar",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "de": {
+                "FORMAT_STRING": "# $",
+                "FULL_NAME": "US-Dollar",
+                "DEC_POINT": ",",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "D",
+                "HIDE_ZERO": "Y"
+            },
+            "en": {
+                "FORMAT_STRING": "$#",
+                "FULL_NAME": "US Dollar",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "fr": {
+                "FORMAT_STRING": "$#",
+                "FULL_NAME": "US Dollar",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "id": {
+                "FORMAT_STRING": "$#",
+                "FULL_NAME": "Dolar AS",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "it": {
+                "FORMAT_STRING": "$#",
+                "FULL_NAME": "Dollaro - Stati Uniti",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "ja": {
+                "FORMAT_STRING": "$#",
+                "FULL_NAME": "米ドル",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "kz": {
+                "FORMAT_STRING": "$#",
+                "FULL_NAME": "АҚШ доллары",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "la": {
+                "FORMAT_STRING": "$#",
+                "FULL_NAME": "Dólar US",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "ms": {
+                "FORMAT_STRING": "$#",
+                "FULL_NAME": "Dolar AS",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "pl": {
+                "FORMAT_STRING": "$#",
+                "FULL_NAME": "US Dollar",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "ru": {
+                "FORMAT_STRING": "$#",
+                "FULL_NAME": "Доллар США",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "sc": {
+                "FORMAT_STRING": "$#",
+                "FULL_NAME": "US Dollar",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "tc": {
+                "FORMAT_STRING": "$#",
+                "FULL_NAME": "US Dollar",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "th": {
+                "FORMAT_STRING": "$#",
+                "FULL_NAME": "ดอลลาร์สหรัฐ",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "tr": {
+                "FORMAT_STRING": "$#",
+                "FULL_NAME": "US Dollar",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "ua": {
+                "FORMAT_STRING": "$#",
+                "FULL_NAME": "Долар США",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "vn": {
+                "FORMAT_STRING": "$#",
+                "FULL_NAME": "US Dollar",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            }
+        }
+    },
+    {
+        "CURRENCY": "EUR",
+        "AMOUNT_CNT": "1",
+        "AMOUNT": "78.3200",
+        "SORT": "300",
+        "BASE": "N",
+        "FULL_NAME": "Евро",
+        "LID": "ru",
+        "FORMAT_STRING": "# &euro;",
+        "DEC_POINT": ".",
+        "THOUSANDS_SEP": null,
+        "DECIMALS": "2",
+        "DATE_UPDATE": "2026-01-31T14:05:56+03:00",
+        "localizations": {
+            "ar": {
+                "FORMAT_STRING": "&euro;#",
+                "FULL_NAME": "يورو",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "br": {
+                "FORMAT_STRING": "&euro;#",
+                "FULL_NAME": "Euro",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "de": {
+                "FORMAT_STRING": "# &euro;",
+                "FULL_NAME": "Euro",
+                "DEC_POINT": ",",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "D",
+                "HIDE_ZERO": "Y"
+            },
+            "en": {
+                "FORMAT_STRING": "&euro;#",
+                "FULL_NAME": "Euro",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "fr": {
+                "FORMAT_STRING": "&euro;#",
+                "FULL_NAME": "Euro",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "id": {
+                "FORMAT_STRING": "&euro;#",
+                "FULL_NAME": "Euro",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "it": {
+                "FORMAT_STRING": "&euro;#",
+                "FULL_NAME": "Euro",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "ja": {
+                "FORMAT_STRING": "&euro;#",
+                "FULL_NAME": "ユーロ",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "kz": {
+                "FORMAT_STRING": "# &euro;",
+                "FULL_NAME": "Еуро",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "B",
+                "HIDE_ZERO": "Y"
+            },
+            "la": {
+                "FORMAT_STRING": "&euro;#",
+                "FULL_NAME": "Euro",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "ms": {
+                "FORMAT_STRING": "&euro;#",
+                "FULL_NAME": "Euro",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "pl": {
+                "FORMAT_STRING": "&euro;#",
+                "FULL_NAME": "Euro",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "ru": {
+                "FORMAT_STRING": "# &euro;",
+                "FULL_NAME": "Евро",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "B",
+                "HIDE_ZERO": "Y"
+            },
+            "sc": {
+                "FORMAT_STRING": "&euro;#",
+                "FULL_NAME": "Euro",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "tc": {
+                "FORMAT_STRING": "&euro;#",
+                "FULL_NAME": "Euro",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "th": {
+                "FORMAT_STRING": "&euro;#",
+                "FULL_NAME": "ยูโร",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "tr": {
+                "FORMAT_STRING": "&euro;#",
+                "FULL_NAME": "Euro",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "ua": {
+                "FORMAT_STRING": "&euro;#",
+                "FULL_NAME": "Євро",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "vn": {
+                "FORMAT_STRING": "&euro;#",
+                "FULL_NAME": "Euro",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            }
+        }
+    },
+    {
+        "CURRENCY": "UAH",
+        "AMOUNT_CNT": "10",
+        "AMOUNT": "25.1100",
+        "SORT": "400",
+        "BASE": "N",
+        "FULL_NAME": "Гривна",
+        "LID": "ru",
+        "FORMAT_STRING": "# грн.",
+        "DEC_POINT": ".",
+        "THOUSANDS_SEP": null,
+        "DECIMALS": "2",
+        "DATE_UPDATE": "2026-01-31T14:05:56+03:00",
+        "localizations": {
+            "ar": {
+                "FORMAT_STRING": "&#8372;#",
+                "FULL_NAME": "هريفنا أوكرانية",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "br": {
+                "FORMAT_STRING": "&#8372;#",
+                "FULL_NAME": "Hryvnia",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "de": {
+                "FORMAT_STRING": "# &#8372;",
+                "FULL_NAME": "Hryvnja",
+                "DEC_POINT": ",",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "D",
+                "HIDE_ZERO": "Y"
+            },
+            "en": {
+                "FORMAT_STRING": "&#8372;#",
+                "FULL_NAME": "Hryvnia",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "fr": {
+                "FORMAT_STRING": "&#8372;#",
+                "FULL_NAME": "Hryvnia",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "id": {
+                "FORMAT_STRING": "&#8372;#",
+                "FULL_NAME": "Hryvnia",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "it": {
+                "FORMAT_STRING": "&#8372;#",
+                "FULL_NAME": "Hryvnia",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "ja": {
+                "FORMAT_STRING": "&#8372;#",
+                "FULL_NAME": "グリブナ",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "kz": {
+                "FORMAT_STRING": "# грн.",
+                "FULL_NAME": "Гривна",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "B",
+                "HIDE_ZERO": "Y"
+            },
+            "la": {
+                "FORMAT_STRING": "&#8372;#",
+                "FULL_NAME": "Hryvnia",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "ms": {
+                "FORMAT_STRING": "&#8372;#",
+                "FULL_NAME": "Hryvnia",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "pl": {
+                "FORMAT_STRING": "&#8372;#",
+                "FULL_NAME": "Hryvnia",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "ru": {
+                "FORMAT_STRING": "# грн.",
+                "FULL_NAME": "Гривна",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "B",
+                "HIDE_ZERO": "Y"
+            },
+            "sc": {
+                "FORMAT_STRING": "&#8372;#",
+                "FULL_NAME": "Hryvnia",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "tc": {
+                "FORMAT_STRING": "&#8372;#",
+                "FULL_NAME": "Hryvnia",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "th": {
+                "FORMAT_STRING": "&#8372;#",
+                "FULL_NAME": "ฮริฟเนีย",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "tr": {
+                "FORMAT_STRING": "&#8372;#",
+                "FULL_NAME": "Hryvnia",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "ua": {
+                "FORMAT_STRING": "&#8372;#",
+                "FULL_NAME": "Гривня",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "vn": {
+                "FORMAT_STRING": "&#8372;#",
+                "FULL_NAME": "Hryvnia",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            }
+        }
+    },
+    {
+        "CURRENCY": "BYN",
+        "AMOUNT_CNT": "1",
+        "AMOUNT": "32.2000",
+        "SORT": "500",
+        "BASE": "N",
+        "FULL_NAME": "Белорусский рубль",
+        "LID": "ru",
+        "FORMAT_STRING": "# руб.",
+        "DEC_POINT": ".",
+        "THOUSANDS_SEP": null,
+        "DECIMALS": "2",
+        "DATE_UPDATE": "2026-01-31T14:05:56+03:00",
+        "localizations": {
+            "ar": {
+                "FORMAT_STRING": "Br#",
+                "FULL_NAME": "روبل بلاروسي",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "br": {
+                "FORMAT_STRING": "Br#",
+                "FULL_NAME": "Belarusian Ruble",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "de": {
+                "FORMAT_STRING": "# Br",
+                "FULL_NAME": "Weißrussischer Rubel",
+                "DEC_POINT": ",",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "D",
+                "HIDE_ZERO": "Y"
+            },
+            "en": {
+                "FORMAT_STRING": "Br#",
+                "FULL_NAME": "Belarusian Ruble",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "fr": {
+                "FORMAT_STRING": "Br#",
+                "FULL_NAME": "Belarusian Ruble",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "id": {
+                "FORMAT_STRING": "Br#",
+                "FULL_NAME": "Ruble Belarusia",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "it": {
+                "FORMAT_STRING": "Br#",
+                "FULL_NAME": "Rublo - Bielorussia",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "ja": {
+                "FORMAT_STRING": "Br#",
+                "FULL_NAME": "ベラルーシルーブル",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "kz": {
+                "FORMAT_STRING": "# руб.",
+                "FULL_NAME": "Беларусь рублі",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "B",
+                "HIDE_ZERO": "Y"
+            },
+            "la": {
+                "FORMAT_STRING": "Br#",
+                "FULL_NAME": "Rublo Bielorruso",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "ms": {
+                "FORMAT_STRING": "Br#",
+                "FULL_NAME": "Ruble Belarus",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "pl": {
+                "FORMAT_STRING": "Br#",
+                "FULL_NAME": "Belarusian Ruble",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "ru": {
+                "FORMAT_STRING": "# руб.",
+                "FULL_NAME": "Белорусский рубль",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "B",
+                "HIDE_ZERO": "Y"
+            },
+            "sc": {
+                "FORMAT_STRING": "Br#",
+                "FULL_NAME": "Belarusian Ruble",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "tc": {
+                "FORMAT_STRING": "Br#",
+                "FULL_NAME": "Belarusian Ruble",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "th": {
+                "FORMAT_STRING": "Br#",
+                "FULL_NAME": "รูเบิลเบลารุส",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "tr": {
+                "FORMAT_STRING": "Br#",
+                "FULL_NAME": "Belarusian Ruble",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "ua": {
+                "FORMAT_STRING": "Br#",
+                "FULL_NAME": "Білоруський рубль",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            },
+            "vn": {
+                "FORMAT_STRING": "Br#",
+                "FULL_NAME": "Belarusian Ruble",
+                "DEC_POINT": ".",
+                "THOUSANDS_SEP": null,
+                "DECIMALS": "2",
+                "THOUSANDS_VARIANT": "C",
+                "HIDE_ZERO": "Y"
+            }
+        }
+    }
+]

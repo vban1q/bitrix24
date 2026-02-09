@@ -1,0 +1,16 @@
+{
+    "AUTO_EXECUTE": "1",
+    "DOCUMENT_TYPE": [
+        "lists",
+        "BizprocDocument",
+        "iblock_15"
+    ],
+    "ENTITY": "BizprocDocument",
+    "ID": "13",
+    "IS_MODIFIED": "N",
+    "MODIFIED": "2026-02-02T10:46:40+03:00",
+    "MODULE_ID": "lists",
+    "NAME": "Выдача наличных",
+    "SYSTEM_CODE": "bitrix_cash",
+    "USER_ID": "1"
+}

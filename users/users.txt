@@ -1,0 +1,191 @@
+[
+    {
+        "ID": "1",
+        "XML_ID": "70625878",
+        "ACTIVE": true,
+        "NAME": "Максим",
+        "LAST_NAME": "Гвоздев",
+        "SECOND_NAME": "",
+        "TIME_ZONE": "Asia/Yekaterinburg",
+        "TIMESTAMP_X": {},
+        "DATE_REGISTER": "2026-01-31T03:00:00+03:00",
+        "PERSONAL_GENDER": "",
+        "PERSONAL_BIRTHDAY": "",
+        "PERSONAL_PHOTO": "https://cdn-ru.bitrix24.ru/b36614566/main/7d2/7d2de528d54278f0c8606af92b0d8368/Dexter morgan.png",
+        "PERSONAL_CITY": "",
+        "WORK_POSITION": "",
+        "LAST_ACTIVITY_DATE": {},
+        "UF_EMPLOYMENT_DATE": "",
+        "UF_DEPARTMENT": [
+            1
+        ],
+        "USER_TYPE": "employee"
+    },
+    {
+        "ID": "13",
+        "XML_ID": "70626262",
+        "ACTIVE": true,
+        "NAME": "milena",
+        "LAST_NAME": "",
+        "TIME_ZONE": "Asia/Yekaterinburg",
+        "TIMESTAMP_X": {},
+        "DATE_REGISTER": "2026-02-02T03:00:00+03:00",
+        "PERSONAL_GENDER": "",
+        "PERSONAL_BIRTHDAY": "",
+        "PERSONAL_PHOTO": "https://cdn-ru.bitrix24.ru/b36614566/main/489/489ec708a7c2c0699acb9b938995d6e5/avatar.png",
+        "LAST_ACTIVITY_DATE": {},
+        "UF_EMPLOYMENT_DATE": "",
+        "UF_DEPARTMENT": [
+            1
+        ],
+        "USER_TYPE": "employee"
+    },
+    {
+        "ID": "15",
+        "XML_ID": "70625894",
+        "ACTIVE": false,
+        "NAME": "",
+        "LAST_NAME": "",
+        "TIME_ZONE": "Asia/Yekaterinburg",
+        "TIMESTAMP_X": {},
+        "DATE_REGISTER": "2026-02-02T03:00:00+03:00",
+        "PERSONAL_GENDER": "",
+        "PERSONAL_BIRTHDAY": "",
+        "LAST_ACTIVITY_DATE": {},
+        "UF_EMPLOYMENT_DATE": "",
+        "UF_DEPARTMENT": [
+            1
+        ],
+        "USER_TYPE": "employee"
+    },
+    {
+        "ID": "17",
+        "XML_ID": "70625850",
+        "ACTIVE": true,
+        "NAME": "",
+        "LAST_NAME": "",
+        "TIME_ZONE": "Asia/Yekaterinburg",
+        "TIMESTAMP_X": {},
+        "DATE_REGISTER": "2026-02-02T03:00:00+03:00",
+        "PERSONAL_GENDER": "",
+        "PERSONAL_BIRTHDAY": "",
+        "LAST_ACTIVITY_DATE": {},
+        "UF_EMPLOYMENT_DATE": "",
+        "UF_DEPARTMENT": [
+            1
+        ],
+        "USER_TYPE": "employee"
+    },
+    {
+        "ID": "19",
+        "XML_ID": "70625922",
+        "ACTIVE": false,
+        "NAME": "",
+        "LAST_NAME": "",
+        "TIME_ZONE": "Asia/Yekaterinburg",
+        "TIMESTAMP_X": {},
+        "DATE_REGISTER": "2026-02-02T03:00:00+03:00",
+        "PERSONAL_GENDER": "",
+        "PERSONAL_BIRTHDAY": "",
+        "LAST_ACTIVITY_DATE": {},
+        "UF_EMPLOYMENT_DATE": "",
+        "UF_DEPARTMENT": [
+            1
+        ],
+        "USER_TYPE": "employee"
+    },
+    {
+        "ID": "21",
+        "XML_ID": "70626310",
+        "ACTIVE": true,
+        "NAME": "Arina",
+        "LAST_NAME": "",
+        "TIME_ZONE": "Asia/Yekaterinburg",
+        "TIMESTAMP_X": {},
+        "DATE_REGISTER": "2026-02-02T03:00:00+03:00",
+        "PERSONAL_GENDER": "",
+        "PERSONAL_BIRTHDAY": "",
+        "PERSONAL_PHOTO": "https://cdn-ru.bitrix24.ru/b36614566/main/73c/73cbaa5de1bfe8377338f9b909930aae/avatar.png",
+        "LAST_ACTIVITY_DATE": {},
+        "UF_EMPLOYMENT_DATE": "",
+        "UF_DEPARTMENT": [
+            1
+        ],
+        "USER_TYPE": "employee"
+    },
+    {
+        "ID": "23",
+        "XML_ID": "70625874",
+        "ACTIVE": false,
+        "NAME": "",
+        "LAST_NAME": "",
+        "TIME_ZONE": "Europe/Moscow",
+        "TIMESTAMP_X": {},
+        "DATE_REGISTER": "2026-02-02T03:00:00+03:00",
+        "PERSONAL_GENDER": "",
+        "PERSONAL_BIRTHDAY": "",
+        "LAST_ACTIVITY_DATE": {},
+        "UF_EMPLOYMENT_DATE": "",
+        "UF_DEPARTMENT": [
+            1
+        ],
+        "USER_TYPE": "employee"
+    },
+    {
+        "ID": "25",
+        "XML_ID": "70626150",
+        "ACTIVE": true,
+        "NAME": "Матвей",
+        "LAST_NAME": "Асмеев",
+        "TIME_ZONE": "Asia/Yekaterinburg",
+        "TIMESTAMP_X": {},
+        "DATE_REGISTER": "2026-02-02T03:00:00+03:00",
+        "PERSONAL_GENDER": "",
+        "PERSONAL_BIRTHDAY": "",
+        "PERSONAL_PHOTO": "https://cdn-ru.bitrix24.ru/b36614566/main/917/917086d4873197669c695453cd951d18/avatar.png",
+        "LAST_ACTIVITY_DATE": {},
+        "UF_EMPLOYMENT_DATE": "",
+        "UF_DEPARTMENT": [
+            1
+        ],
+        "USER_TYPE": "employee"
+    },
+    {
+        "ID": "27",
+        "XML_ID": "70626458",
+        "ACTIVE": true,
+        "NAME": "Maksim",
+        "LAST_NAME": "",
+        "TIME_ZONE": "Asia/Yekaterinburg",
+        "TIMESTAMP_X": {},
+        "DATE_REGISTER": "2026-02-02T03:00:00+03:00",
+        "PERSONAL_GENDER": "",
+        "PERSONAL_BIRTHDAY": "",
+        "PERSONAL_PHOTO": "https://cdn-ru.bitrix24.ru/b36614566/main/670/6704322b20414df93e23e2b0825f313b/avatar.png",
+        "LAST_ACTIVITY_DATE": {},
+        "UF_EMPLOYMENT_DATE": "",
+        "UF_DEPARTMENT": [
+            1
+        ],
+        "USER_TYPE": "employee"
+    },
+    {
+        "ID": "29",
+        "XML_ID": "70628006",
+        "ACTIVE": true,
+        "NAME": "ШВП",
+        "LAST_NAME": ".",
+        "TIME_ZONE": "Asia/Yekaterinburg",
+        "TIMESTAMP_X": {},
+        "DATE_REGISTER": "2026-02-02T03:00:00+03:00",
+        "PERSONAL_GENDER": "",
+        "PERSONAL_BIRTHDAY": "",
+        "PERSONAL_PHOTO": "https://cdn-ru.bitrix24.ru/b36614566/main/824/824d09b9777fbfaa6f95c1c1686afd65/zagruzhennoe.jpg.png",
+        "LAST_ACTIVITY_DATE": {},
+        "UF_EMPLOYMENT_DATE": "",
+        "UF_DEPARTMENT": [
+            1
+        ],
+        "USER_TYPE": "employee"
+    }
+]
